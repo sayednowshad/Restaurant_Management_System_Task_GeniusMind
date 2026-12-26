@@ -163,3 +163,35 @@ flowchart TD
     class A,B,C,D,E,F,G orange
 
 ```
+
+```mermaid
+
+flowchart TD
+    A["User Performs an Action"] --> B["Validate Input"]
+    B --> C{"Input Valid?"}
+
+    C -->|No| D["Show Error Message"]
+    D --> E["Allow User to Correct"]
+
+    E --> B
+
+    C -->|Yes| F["Check Business Rules"]
+    F --> G{"Any Risk or Conflict?"}
+
+    G -->|Yes| H["Handle Exception"]
+    H --> I["Show Alternative or Retry"]
+
+    G -->|No| J["Process Request"]
+    J --> K["Confirm Success"]
+    K --> L["Update Records"]
+
+    classDef start fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    classDef validation fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef error fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
+    classDef success fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class A start
+    class B,C,F,G validation
+    class D,E,H,I error
+    class J,K,L success
+
+```
