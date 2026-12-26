@@ -1,4 +1,4 @@
-# Haven - Hotel & Restaurant UI Prototype
+# Haven - Hotel & Restaurant Management Prototype
 
 A responsive React UI prototype for a hotel and restaurant platform, organized around three business outcomes:
 
