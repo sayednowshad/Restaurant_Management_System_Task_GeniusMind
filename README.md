@@ -39,3 +39,49 @@ Features:
 4. Booking Management – Manage table and room reservations.
 5. Feedback Analysis – Identify customer issues and satisfaction.
 6. Business Performance – Monitor overall business growth.
+
+
+```mermaid
+
+
+flowchart TD
+    A["🏨 Hotel & Restaurant System"]
+
+    A --> B["👤 Customer Experience"]
+    A --> C["💰 Revenue Growth"]
+    A --> D["📈 Business Growth"]
+
+    B --> B1["Browse Menu"]
+    B1 --> B2["Place Order / Make Booking"]
+    B2 --> B3["Offers & Reward Points"]
+    B3 --> B4["Feedback & History"]
+
+    C --> C1["Create Offers & Coupons"]
+    C1 --> C2["Promote Food & Services"]
+    C2 --> C3["Increase Sales"]
+    C3 --> C4["Encourage Repeat Purchases"]
+
+    D --> D1["Manage Customer Profiles"]
+    D1 --> D2["Classify: New / Regular / VIP"]
+    D2 --> D3["Analyze Customer Feedback"]
+    D3 --> D4["Improve Business Services"]
+
+    B4 --> E["🔄 Better Customer Relationships"]
+    C4 --> E
+    D4 --> E
+
+    E --> F["🚀 Business Growth"]
+
+    classDef main fill:#172554,color:#fff,stroke:#2563eb,stroke-width:2px
+    classDef customer fill:#dbeafe,color:#1e3a8a,stroke:#3b82f6
+    classDef revenue fill:#dcfce7,color:#14532d,stroke:#22c55e
+    classDef business fill:#ffedd5,color:#7c2d12,stroke:#f97316
+    classDef result fill:#f3e8ff,color:#581c87,stroke:#a855f7,stroke-width:2px
+
+    class A main
+    class B,B1,B2,B3,B4 customer
+    class C,C1,C2,C3,C4 revenue
+    class D,D1,D2,D3,D4 business
+    class E,F result
+
+``` 
